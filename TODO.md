@@ -1,1 +1,2 @@
 - Incremental time based backups
+- Update README.md with subcommands
